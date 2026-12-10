@@ -24,3 +24,10 @@
 - `types/` — өгөгдлийн төрөл
 - `supabase/migrations/` — database schema ба RLS policy
 
+## GitHub Pages
+
+Push to `main` to build and deploy the static export. The site uses the repository base path `/smart-phone-case`.
+
+For the first deployment, open **Settings → Pages** in the GitHub repository and set **Build and deployment → Source** to **GitHub Actions**. The workflow at `.github/workflows/deploy-pages.yml` then publishes the site automatically.
+
+In Supabase Authentication URL Configuration, add `https://realzuvtnn.github.io/smart-phone-case/` to the allowed redirect URLs for magic-link sign-in.

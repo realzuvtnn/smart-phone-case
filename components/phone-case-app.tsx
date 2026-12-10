@@ -104,7 +104,7 @@ export default function PhoneCaseApp() {
     if (!supabase) return;
     const { error } = await supabase.auth.signInWithOtp({
       email,
-      options: { emailRedirectTo: window.location.origin },
+      options: { emailRedirectTo: window.location.href },
     });
     setMessage(error ? error.message : "Нэвтрэх холбоос имэйл рүү илгээгдлээ.");
   }
